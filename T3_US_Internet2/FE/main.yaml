@@ -16,3 +16,355 @@ s0:
   ports:
     "1_1":
       capacity: 100000
+    "core1-alba_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.alba:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-alba_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.alba:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-ashb_HundredGigE0_0_0_32":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.ashb:port+HundredGigE0_0_0_32"
+      wanlink: True
+    "core1-ashb_HundredGigE0_0_0_33":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.ashb:port+HundredGigE0_0_0_33"
+      wanlink: True
+    "core1-bois_HundredGigE0_0_0_32":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.bois:port+HundredGigE0_0_0_32"
+      wanlink: True
+    "core1-bois_HundredGigE0_0_0_33":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.bois:port+HundredGigE0_0_0_33"
+      wanlink: True
+    "core1-bost_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.bost:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-bost_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.bost:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-char_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.char:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-char_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.char:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-cinc_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.cinc:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-cinc_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.cinc:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-clev_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.clev:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-clev_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.clev:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-dall_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.dall:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-dall_HundredGigE0_0_0_29":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.dall:port+HundredGigE0_0_0_29"
+      wanlink: True
+    "agg1-dall3_HundredGigE0_0_0_46":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+agg1.dall3:port+HundredGigE0_0_0_46"
+      wanlink: True
+    "agg1-dall3_HundredGigE0_0_0_47":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+agg1.dall3:port+HundredGigE0_0_0_47"
+      wanlink: True
+    "core1-denv_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.denv:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-denv_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.denv:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-elpa_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.elpa:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-elpa_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.elpa:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-eqch_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.eqch:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-eqch_HundredGigE0_0_0_33":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.eqch:port+HundredGigE0_0_0_33"
+      wanlink: True
+    "core1-hart2_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.hart2:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-hart2_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.hart2:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-holy_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.holy:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-holy_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.holy:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-houh_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.houh:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-houh_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.houh:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-hous_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.hous:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-hous_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.hous:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-indi_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.indi:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-indi_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.indi:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-jack_HundredGigE0_0_0_29":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.jack:port+HundredGigE0_0_0_29"
+      wanlink: True
+    "core1-jack_HundredGigE0_0_0_28":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.jack:port+HundredGigE0_0_0_28"
+      wanlink: True
+    "core1-jcsn_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.jcsn:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-jcsn_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.jcsn:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-lasv_HundredGigE0_0_0_29":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.lasv:port+HundredGigE0_0_0_29"
+      wanlink: True
+    "core1-lasv_HundredGigE0_0_0_28":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.lasv:port+HundredGigE0_0_0_28"
+      wanlink: True
+    "core1-losa_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.losa:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-losa_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.losa:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "agg1-losa2_HundredGigE0_0_0_41":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+agg1.losa2:port+HundredGigE0_0_0_41"
+      wanlink: True
+    "agg1-losa2_HundredGigE0_0_0_11":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+agg1.losa2:port+HundredGigE0_0_0_11"
+      wanlink: True
+    "core1-loui_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.loui:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-loui_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.loui:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-macc_HundredGigE0_0_0_8":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.macc:port+HundredGigE0_0_0_8"
+      wanlink: True
+    "core1-macc_HundredGigE0_0_0_6":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.macc:port+HundredGigE0_0_0_6"
+      wanlink: True
+    "core1-minn_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.minn:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-minn_HundredGigE0_0_0_32":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.minn:port+HundredGigE0_0_0_32"
+      wanlink: True
+    "core1-miss_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.miss:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-miss_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.miss:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-nash_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.nash:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-nash_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.nash:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-newy32aoa_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.newy32aoa:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-newy32aoa_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.newy32aoa:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-pens_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.pens:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-pens_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.pens:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-phil_HundredGigE0_0_0_32":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.phil:port+HundredGigE0_0_0_32"
+      wanlink: True
+    "core1-phil_HundredGigE0_0_0_33":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.phil:port+HundredGigE0_0_0_33"
+      wanlink: True
+    "core1-phoe_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.phoe:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-phoe_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.phoe:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-pitt_HundredGigE0_0_0_28":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.pitt:port+HundredGigE0_0_0_28"
+      wanlink: True
+    "core1-pitt_HundredGigE0_0_0_29":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.pitt:port+HundredGigE0_0_0_29"
+      wanlink: True
+    "core1-port_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.port:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-port_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.port:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-rale_HundredGigE0_0_0_28":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.rale:port+HundredGigE0_0_0_28"
+      wanlink: True
+    "core1-rale_HundredGigE0_0_0_29":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.rale:port+HundredGigE0_0_0_29"
+      wanlink: True
+    "core1-reno_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.reno:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-reno_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.reno:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-sacr_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.sacr:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-sacr_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.sacr:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-salt_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.salt:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-salt_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.salt:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-seat_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.seat:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-seat_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.seat:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-star_HundredGigE0_0_0_32":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.star:port+HundredGigE0_0_0_32"
+      wanlink: True
+    "core1-star_HundredGigE0_0_0_33":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.star:port+HundredGigE0_0_0_33"
+      wanlink: True
+    "core1-sunn_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.sunn:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-sunn_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.sunn:port+HundredGigE0_0_0_31"
+      wanlink: True
+    "core1-tole2_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.tole2:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-tole2_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.tole2:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-tucs_HundredGigE0_0_0_28":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.tucs:port+HundredGigE0_0_0_28"
+      wanlink: True
+    "core1-tucs_HundredGigE0_0_0_29":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.tucs:port+HundredGigE0_0_0_29"
+      wanlink: True
+    "core1-tuls_HundredGigE0_0_0_27":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.tuls:port+HundredGigE0_0_0_27"
+      wanlink: True
+    "core1-tuls_HundredGigE0_0_0_26":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.tuls:port+HundredGigE0_0_0_26"
+      wanlink: True
+    "core1-wash_HundredGigE0_0_0_30":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.wash:port+HundredGigE0_0_0_30"
+      wanlink: True
+    "core1-wash_HundredGigE0_0_0_31":
+      capacity: 100000
+      isAlias: "urn:ogf:network:al2s.internet2.edu:2023:node+core1.wash:port+HundredGigE0_0_0_31"
+      wanlink: True
