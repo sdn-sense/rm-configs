@@ -742,16 +742,41 @@ def validate_agent_main(site_name, site_path, agent_dir, agent_data, fe_data, re
         if shaping is not None and shaping not in VALID_QOS_SHAPING:
             report.error(rel, f"qos.shaping '{shaping}' is invalid, expected one of {VALID_QOS_SHAPING}")
 
-        qos_intfs = qos.get("interfaces")
-        if isinstance(qos_intfs, dict) and qos_intfs:
+        # interfaces: SENSE L3 ranges; hostqos_interfaces: ranges Host QoS may shape (same shape).
+        qos_ranges = {}
+        for qos_key in ("interfaces", "hostqos_interfaces"):
+            qos_intfs = qos.get(qos_key)
+            if not isinstance(qos_intfs, dict) or not qos_intfs:
+                continue
             for qos_intf_name, qos_intf_data in qos_intfs.items():
+                context = f"qos.{qos_key}.{qos_intf_name}"
                 if not isinstance(qos_intf_data, dict):
+                    if qos_key == "hostqos_interfaces":
+                        report.error(rel, f"{context} must be a mapping with master_intf and ipv6_range/ipv4_range")
                     continue
                 master = qos_intf_data.get("master_intf")
                 if not master:
-                    report.warning(rel, f"QoS interface '{qos_intf_name}' missing 'master_intf'")
+                    report.warning(rel, f"{context} missing 'master_intf'")
                 elif master not in interfaces:
-                    report.warning(rel, f"QoS interface '{qos_intf_name}' master_intf '{master}' not in agent.interfaces")
+                    report.warning(rel, f"{context} master_intf '{master}' not in agent.interfaces")
+                for range_key, version in (("ipv6_range", 6), ("ipv4_range", 4)):
+                    values = qos_intf_data.get(range_key)
+                    for value in values if isinstance(values, list) else ([] if values is None else [values]):
+                        try:
+                            net = ipaddress.ip_network(str(value), strict=False)
+                        except ValueError as exc:
+                            report.error(rel, f"{context}.{range_key} invalid network '{value}': {exc}")
+                            continue
+                        if net.version != version:
+                            report.error(rel, f"{context}.{range_key} '{value}' is not IPv{version}")
+                            continue
+                        qos_ranges.setdefault(qos_key, []).append((context, net))
+
+        # A range SENSE controls (qos.interfaces) is not available to Host QoS.
+        for hq_context, hq_net in qos_ranges.get("hostqos_interfaces", []):
+            for sense_context, sense_net in qos_ranges.get("interfaces", []):
+                if hq_net.version == sense_net.version and hq_net.overlaps(sense_net):
+                    report.error(rel, f"{hq_context} range {hq_net} overlaps SENSE range {sense_net} of {sense_context}")
 
 
 # ---------------------------------------------------------------------------

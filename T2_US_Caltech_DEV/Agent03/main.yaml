@@ -53,7 +53,7 @@ qos:
       ipv6_range: 2605:d9c0:6:2649::0/64
       master_intf: bond0
     sensexrd11:
-      ipv6_range: 22605:d9c0:6:2650::0/64
+      ipv6_range: 2605:d9c0:6:2650::0/64
       master_intf: bond0
     sensexrd12:
       ipv6_range: 2605:d9c0:6:2651::0/64
@@ -70,3 +70,12 @@ qos:
     sensexrd16:
       ipv6_range: 2605:d9c0:6:2655::0/64
       master_intf: bond0
+  hostqos_interfaces:
+    v2003:
+      master_intf: bond0
+      ipv6_range:
+        - 2605:d9c0:6:2003::1:13/128
+        - 2605:d9c0:6:2003::1:23/128
+        - 2605:d9c0:6:2003::a:13/128
+        - 2605:d9c0:6:2003::b:13/128
+      ipv4_range: [198.32.43.100/32, 198.32.43.108/32]
